@@ -1,4 +1,4 @@
-The RTF Drone exposes a 3.3v serial port via the Telemetry connector, which is unused as the drone ships from the factory.  Removing the plastic cover exposes the connector
+The RTF Drone includes a 3.3v serial port via the Telemetry connector, which is unused as the drone ships from the factory.  Removing the plastic cover exposes the connector
 ![RTF Drone Telemetry Port](https://github.com/PhilippeDoucette/Intel-RTF-Drone-with-servo-control/blob/master/images/20181116_143943.jpg)
 
 
