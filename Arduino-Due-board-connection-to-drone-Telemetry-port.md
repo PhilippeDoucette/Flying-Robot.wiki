@@ -4,7 +4,9 @@ Intel® RTF Drone
 
 
 
-
+<p align="center">
+<img src="master/images/20181116_143943.jpg" width="500"/>
+</p>
 
 
 
