@@ -1,6 +1,3 @@
+It is not possible to connect the serial ports of of the Intel® Aero Compute Board directly to the serial ports of most Arduinos.  The Aero Compute Board has 3.3v ports, while most Arduino (Uno and Mega) have 5v ports. DO NOT CONNECT AERO SERIAL UART TO ARDUINO UNO THROUGH TX & RX pins.  However, the  [Arduino Due](https://store.arduino.cc/usa/arduino-due) board has 3.3v ports and should be able to be connected directly to the Drone's telemetry port.
+
 This step has not yet been completed.
-
-
-The [Arduino Due](https://store.arduino.cc/usa/arduino-due) can be connected directly to the RTF Drone via the Telemetry port.
-
- 
