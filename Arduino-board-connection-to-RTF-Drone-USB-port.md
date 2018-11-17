@@ -9,4 +9,4 @@ ROS Serial, running on the drone, would be programmed to use the same Linux seri
 
 During flight, the keyboard, mouse, and USB muti-port hub would be removed and the Arduino would be plugged directly into the drone. Two USB cables must be strung together to get from the drone to the Arduino. 
 
-It may be possible to eliminate the two USB cables by connecting a 3.3v Arduino board to the serial port available in the Telemetry connection on the drone. This will also be explored as a cleaner way to implement communication.
+It may be possible to eliminate the two USB cables by connecting a 3.3v Arduino board to the serial port available in the [Telemetry Connector](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Arduino-board-connection-to-RTF-Drone-Telemetry-port) on the drone. This will also be explored as a cleaner way to implement communication.
