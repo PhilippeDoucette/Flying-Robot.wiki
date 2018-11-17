@@ -11,7 +11,7 @@ A laptop will be used to develop code for the RTF Drone and the Arduino board. A
 
 ### [Intel RealSense Depth Camera](https://realsense.intel.com/?cid=sem43700027465227447&intel_term=intel%20realsense&campaign_name=CONS%5ES%5ERealsense%5EB%5ERealSense%5EExact&gclid=CjwKCAiA8rnfBRB3EiwAhrhBGjMGHhr8gOHYJ0Eh6OnD65TAYiozqgOoXxl0etA-cfy5BBzzSxbFGRoC3z8QAvD_BwE&gclsrc=aw.ds)
 
-### Visual Studio Code](https://code.visualstudio.com/) integrated development environment
+### [Visual Studio Code](https://code.visualstudio.com/) integrated development environment
 * Python
 * C++
 
