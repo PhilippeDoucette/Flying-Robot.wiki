@@ -1,5 +1,11 @@
 A laptop will be used to develop code for the RTF Drone and the Arduino board.  A laptop is preferred to a desk-bound workstation, as it can be carried into the field during drone testing.
 
 Linux Ubuntu operating system
-ROS (Robot Operating System)
- 
+
+ROS kinetic
+* [ROS Serial](http://wiki.ros.org/rosserial)
+* [ROS Serial Arduino](http://wiki.ros.org/rosserial_arduino)
+* [ROS Python](http://wiki.ros.org/rospy)
+* [RealSense](http://wiki.ros.org/RealSense)
+* [Catkin workspaces](http://wiki.ros.org/catkin/workspaces)
+
