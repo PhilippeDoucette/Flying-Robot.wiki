@@ -4,3 +4,7 @@ The Intel® RTF Drone runs Ubuntu. The Ardino IDE is downloaded and installed di
 This is not really meant to be the development environment. An Ubuntu laptop running Arduino IDE would be used to flash the Arduino board, which could then be plugged into the drone for final testing. The setup pictured is really meant to show that USB communication is feasible between the drone and the Arduino in a "Hello World" example.  
 
 ROS Serial, running on the drone, would be programmed to use the same Linux serial port to communicate with the Arduino to control the servo.
+
+During flight, the keyboard, mouse, and USB muti-port hub would be removed and the Arduino would be plugged directly into the drone. Two USB cables must be strung together to get from the drone to the Arduino. 
+
+It may be possible to eliminate the two USB cables by connecting a 3.3v Arduino board to the serial port available in the Telemetry connection on the drone. This will also be explored as a cleaner way to implement communication.
