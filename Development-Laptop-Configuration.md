@@ -8,7 +8,10 @@ Linux [Ubuntu](https://www.ubuntu.com/) operating system
 * [ROS Python](http://wiki.ros.org/rospy)
 * [RealSense](http://wiki.ros.org/RealSense)
 * [Catkin Workspaces](http://wiki.ros.org/catkin/workspaces)
+[Intel RealSense Depth Camera](https://realsense.intel.com/?cid=sem43700027465227447&intel_term=intel%20realsense&campaign_name=CONS%5ES%5ERealsense%5EB%5ERealSense%5EExact&gclid=CjwKCAiA8rnfBRB3EiwAhrhBGjMGHhr8gOHYJ0Eh6OnD65TAYiozqgOoXxl0etA-cfy5BBzzSxbFGRoC3z8QAvD_BwE&gclsrc=aw.ds)
 
-[Visual Studio Code](https://code.visualstudio.com/) integrated development environment
+Visual Studio Code](https://code.visualstudio.com/) integrated development environment
 * Python
 * C++
+
+Intel RealSense Depth Camera 
