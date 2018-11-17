@@ -2,7 +2,7 @@ It is not possible to connect the serial ports of of the Intel® Aero Compute Bo
 
 ![Arduino Due](https://github.com/PhilippeDoucette/Intel-RTF-Drone-with-servo-control/blob/master/images/A000062_featured_2.jpg)
 
-The pinout of the Telemetry port shows that a 3.3v serial port is available for use
+The pinout of the Telemetry port shows that a 3.3v serial port is available for use on pins 4 and 5.
 ![Telemetry Pinout](https://github.com/PhilippeDoucette/Flying-Robot/blob/master/images/Telemetry%20Port%20Pinout.png)
 
 
