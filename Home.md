@@ -1,6 +1,6 @@
 One might wonder: Why create a quad-rotor with wheels? There are many good reasons.
-* Lower power consumption, therefore longer mission times.
-* Safer operation near people and animals
+* Low power consumption, therefore longer mission times.
+* Safe operation near people and animals
 * Clandestine operation
 * Weather avoidance
 * Ground element interaction
