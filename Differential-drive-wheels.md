@@ -1,2 +1,2 @@
-Drive along the ground using two driven wheels.
+Drive along the ground using two driven wheels. The front wheels are driven by two continuous rotation servos; the rear wheels free-wheel. 
 ![Differential Drive](https://github.com/PhilippeDoucette/Flying-Robot/blob/master/images/IMGP1464%20(2).JPG)
