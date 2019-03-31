@@ -15,4 +15,3 @@ A laptop will be used to develop code for the RTF Drone and the Arduino board. A
 * Python
 * C++
 
-### Intel RealSense Depth Camera 
