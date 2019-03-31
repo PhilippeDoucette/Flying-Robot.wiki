@@ -1,4 +1,4 @@
-One might wonder: Why create a quad-rotor with wheels? A wheeled robot that can fly is perhaps a different perspective than a quad-rotor with wheels. When the wheeled robot encounters an insurmountable obstacle, such as a fence, it flies over it.  
+One might wonder: Why create a quad-rotor with wheels? A wheeled robot that can fly is perhaps a different perspective than a quad-rotor with wheels. When this wheeled robot encounters an insurmountable obstacle, such as a fence, it flies over it.  
 
 There are many good reasons to mix flight and ground modes.
 
