@@ -1,7 +1,7 @@
 * [Home](https://github.com/PhilippeDoucette/Flying-Robot/wiki)
 * [Drone Computers](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Drone-Computers)
 * [Arduino Connection to Intel Aero](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Arduino-connection-to-Intel-RTF-Drone)
-* * [USB-port](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Arduino-board-connection-to-RTF-Drone-USB-port)
+ * [USB-port](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Arduino-board-connection-to-RTF-Drone-USB-port)
 * * [Arduino board connection to RTF Drone Telemetry port](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Arduino-board-connection-to-RTF-Drone-Telemetry-port)
 * * [Serial port connection to drone Telemetry port](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Serial-port-connection-to-drone-Telemetry-port)
 * [ROS control of Arduino](https://github.com/PhilippeDoucette/Flying-Robot/wiki/ROS-control-of-Arduino)
