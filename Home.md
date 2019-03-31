@@ -14,7 +14,7 @@ A quad-rotor of this size is limited to about 15 minutes of flight time. If the 
 
 The goal is to turn an Intel Ready-to-Fly Drone into a full robot.  The drone comes with advanced Intel RealSense cameras, but lacks an easy way to control servos, stepper motors, and the many electronic sensors available.  By connecting an Arduino to the drone, many types of devices can then be controlled by the drone AI. An additional benefit is that a lot of the possessing needed to do pulse width modulation for servos and read loops for sensors are off-loaded from the drone's main computer.
 
-The robot is interconnected via the internet to data-center servers that perform computationally intensive tasks, such as voice command recognition. A client/server network facilitates many robots interacting with shared servers at a distant location.
+The robot is interconnected via the internet to data-center servers that perform computationally intensive tasks, such as voice command recognition and swarm coordination. A client/server network facilitates many robots interacting with shared servers at a distant location.
 
 
 
