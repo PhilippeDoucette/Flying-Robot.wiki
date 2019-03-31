@@ -8,7 +8,7 @@
 * [Current Software Versions](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Current-Software-Versions)
   * [Drone Configuration](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Drone-Configuration)
   * [Development Laptop Configuration](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Development-Laptop-Configuration)
-* Sub Systems
+* Arduino Systems
   * [Differential drive wheels](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Differential-drive-wheels)
   * Servo controllers
   * Stereo amplifier and speakers
