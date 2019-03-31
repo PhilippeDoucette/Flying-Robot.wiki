@@ -9,7 +9,7 @@
   * [Drone Configuration](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Drone-Configuration)
   * [Development Laptop Configuration](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Development-Laptop-Configuration)
 * Sub Systems
-  * https://github.com/PhilippeDoucette/Flying-Robot/wiki/Differential-drive-wheels
+  * [Differential drive wheels](https://github.com/PhilippeDoucette/Flying-Robot/wiki/Differential-drive-wheels)
   * Servo controllers
   * Stereo amplifier and speakers
   * Text-to-speech speech system and speaker
